@@ -1,17 +1,18 @@
-# 🚀 Capstone Project - Frontend AI Engineering (FE-01)
+# 🚀 Flyrank Frontend AI Engineering Internship - Capstone Repository (FE-01)
 
-![Track](https://img.shields.io/badge/Track-Frontend%20AI%20Engineering-blue.svg)
-![Phase](https://img.shields.io/badge/Phase-Setup-green.svg)
-![License](https://img.shields.io/badge/License-MIT-purple.svg)
-![Conventional Commits](https://img.shields.io/badge/Conventional%20Commits-1.0.0-orange.svg)
+![Organization](https://img.shields.io/badge/Organization-Flyrank-indigo.svg?style=flat-square&logo=rocket)
+![Track](https://img.shields.io/badge/Track-Frontend%20AI%20Engineering-blue.svg?style=flat-square)
+![Phase](https://img.shields.io/badge/Phase-Setup-green.svg?style=flat-square)
+![License](https://img.shields.io/badge/License-MIT-purple.svg?style=flat-square)
+![Conventional Commits](https://img.shields.io/badge/Conventional%20Commits-1.0.0-orange.svg?style=flat-square)
 
-Welcome to the **Frontend AI Engineering Capstone Repository**. This project demonstrates AI-assisted software engineering practices, leveraging modern AI toolchains, automated workflows, and standardized commit conventions.
+Welcome to my official capstone repository for the **Flyrank Frontend AI Engineering Internship**. This repository serves as the baseline environment, demonstrating AI-assisted development toolchains, conventional commit history, and automated code quality practices.
 
 ---
 
-## 📌 Project Overview
+## 📌 Internship & Project Overview
 
-This repository acts as the foundation for the Frontend AI Engineering track projects. It establishes environment standards, developer tooling configuration, and continuous integration rules using AI assistants (Claude Code / Cursor / Antigravity AI).
+This repository establishes the foundational toolchain and workspace setup for the **Flyrank Frontend AI Engineering** curriculum. It enforces environment standards, AI assistant guidelines (`CLAUDE.md`), and conventional commit practices.
 
 ### 🎯 Key Objectives
 - Standardize AI-assisted development environments and project conventions.

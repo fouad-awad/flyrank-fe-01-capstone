@@ -1,6 +1,6 @@
-# Project Guidelines & AI Assistant Rules
+# Flyrank Frontend AI Engineering Internship - AI Guidelines & Rules
 
-Welcome to the Capstone Project repo for the **Frontend AI Engineering Track**!
+Welcome to the capstone repository for the **Flyrank Frontend AI Engineering Internship** (Assignment FE-01).
 
 ## 🛠 Tech Stack & Architecture
 - **Language & Runtime**: TypeScript / JavaScript (Node.js LTS)
